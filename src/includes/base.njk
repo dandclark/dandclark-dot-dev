@@ -3,8 +3,10 @@
   {% include "head.html" %}
 </head>
 <body>
-  {% include "header.html" %}
+{% include "header.html" %}
   <main>
-    {{ content | safe }}
+{% if wrapInContentBox %}<div class="content-box">{% endif %}
+{{ content | safe }}
+{% if wrapInContentBox %}</div>{% endif %}
   </main>
 </body>
