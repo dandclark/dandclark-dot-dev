@@ -2,7 +2,7 @@
     --main-text-color: #cac7c7;
     --bg-color: #202020;
     --content-box-bg-color: #414141;
-    --link-color: rgb(155, 155, 255);
+    --link-color: rgb(170, 170, 255);
     --link-shadow-color: rgba(255, 255, 255, 0.4);
 }
 
@@ -74,6 +74,7 @@ body {
 .titlebar.content-box a {
     color: var(--main-text-color);
     display: block;
+    text-decoration: none;
 }
 
 .titlebar.content-box .link-outline:has(a:hover) {
@@ -82,7 +83,6 @@ body {
 
 .titlebar.content-box a:hover {
     text-shadow: none;
-    text-decoration: none;
 }
 
 .titlebar.content-box a.main-link:hover {
@@ -121,14 +121,19 @@ nav {
 
 .content-box a {
     color: var(--link-color);
-    text-decoration: none;
+    text-decoration-thickness: 0.06em;
+    text-underline-offset: 0.15em;
     transition-property: text-shadow;
     transition-duration: 0.25s;
 }
 
 .content-box a:hover {
     text-shadow:  var(--link-shadow-color) 0em 0em 0.5em;
-    text-decoration: underline;
+    text-decoration-thickness: 0.1em;
+}
+
+.content-box a.social-link:not(:hover) {
+    text-decoration: none;
 }
 
 .content-box ul {
@@ -180,7 +185,6 @@ a.current .link-outline {
 
 .social-icon svg {
     width: 100%;
-    height: 100%;
     fill: currentColor;
 }
 
