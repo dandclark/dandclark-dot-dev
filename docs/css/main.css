@@ -164,7 +164,8 @@ a.current .link-outline {
     view-transition-name: current;
 }
 
-.social-link {
+.social-link,
+.contact-item {
     display: inline-flex;
     align-items: center;
     gap: 0.45em;
