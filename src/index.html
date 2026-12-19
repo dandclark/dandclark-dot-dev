@@ -12,11 +12,13 @@ layout: "base.njk"
     You can learn more about what I do
     <a href="/about.html">here</a>, or find me at one of these places:
   </div>
-  <ul>
+  <!-- role="list" keeps list semantics in Safari, which drops them when list-style is none:
+   https://bugs.webkit.org/show_bug.cgi?id=170179 -->
+  <ul class="contact-list" role="list">
     <li><span id="sneaky">@</span></li>
-    <li><a href="https://github.com/dandclark/">GitHub</a></li>
-    <li><a rel="me" href="https://mastodon.social/@dandclark">Mastodon</a></li>
-    <li><a href="https://www.linkedin.com/in/daniel-clark-a4a0b658/">LinkedIn</a></li>
-    <li><a href="https://twitter.com/dandclark1">Twitter</a></li>
+    <li><a class="social-link" href="https://github.com/dandclark/"><span class="social-icon" aria-hidden="true">{% include "icons/github.svg" %}</span>GitHub</a></li>
+    <li><a class="social-link" rel="me" href="https://mastodon.social/@dandclark"><span class="social-icon" aria-hidden="true">{% include "icons/mastodon.svg" %}</span>Mastodon</a></li>
+    <li><a class="social-link" href="https://www.linkedin.com/in/daniel-clark-a4a0b658/"><span class="social-icon" aria-hidden="true">{% include "icons/linkedin.svg" %}</span>LinkedIn</a></li>
+    <li><a class="social-link" href="https://x.com/dandclark1"><span class="social-icon" aria-hidden="true">{% include "icons/x.svg" %}</span>Twitter</a></li>
   </ul>
 </div>
