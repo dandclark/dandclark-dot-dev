@@ -192,3 +192,48 @@ a.current .link-outline {
     list-style: none;
     padding-left: 0;
 }
+
+@media (max-width: 60em) {
+    .titlebar {
+        flex-wrap: wrap;
+        gap: 1em;
+        min-width: auto;
+    }
+
+    .titlebar > .main-link-container {
+        flex: 1 1 0;
+    }
+
+    .titlebar #main-title {
+        font-size: clamp(1.6em, 9vw, 3.5em);
+    }
+
+    .titlebar #secondary-title {
+        font-size: clamp(1.2em, 4.5vw, 1.8em);
+    }
+
+    .titlebar #img-container {
+        width: clamp(4.5em, 18vw, 8em);
+        height: clamp(4.5em, 18vw, 8em);
+    }
+
+    .titlebar > .main-link-container a {
+        padding: 0.5em;
+    }
+
+    nav {
+        flex-basis: 100%;
+        padding: 0.5em;
+    }
+}
+
+@media (max-width: 40em) {
+    .content-box {
+        margin: 0.5em;
+        padding: 0.75em;
+    }
+
+    nav {
+        font-size: 1.2em;
+    }
+}
